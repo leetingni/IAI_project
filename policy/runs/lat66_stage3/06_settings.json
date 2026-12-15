@@ -1,0 +1,8 @@
+{
+  "steps": 200000,
+  "obs_staleness_min_ms": 16.0,
+  "obs_staleness_max_ms": 66.0,
+  "stage3_delay_ticks": 1,
+  "stage3_lag_min_ms": 0.0,
+  "stage3_lag_max_ms": 15.0
+}

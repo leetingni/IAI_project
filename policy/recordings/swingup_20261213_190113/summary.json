@@ -1,0 +1,18 @@
+{
+  "mode": "swingup",
+  "tries": 3,
+  "window_s": 20.0,
+  "hold_s": 10.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "settle_s": 3.710772,
+      "passed": true,
+      "reason": "通過",
+      "streak_s": 10.1240479999999,
+      "swingup_s": 3.710772,
+      "latency_ms": 16.155571635311144
+    }
+  ],
+  "median_s": null
+}
