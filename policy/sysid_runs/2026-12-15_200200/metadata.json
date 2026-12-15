@@ -1,0 +1,10 @@
+{
+  "port": "/dev/cu.usbserial-110",
+  "baud": 2000000,
+  "hanging_zero_rad": 0.00153399130795151,
+  "n_free_runs": 3,
+  "free_swing_duration_s": 10.0,
+  "sample_hz": 100.0,
+  "firmware": "LowLevelServer.ino",
+  "timestamp": "2026-12-15T20:02:12"
+}

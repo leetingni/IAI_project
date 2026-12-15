@@ -1,0 +1,18 @@
+# 網站建置輸出
+site/
+# macOS
+.DS_Store
+# Python
+__pycache__/
+.venv/
+
+# 助教內部文件（放在 ~/rip-course-ta，不要進 repo）
+CLAUDE.md
+CLAUDE.local.md
+docs/
+
+# 學生執行工具時產生的檔案（每台機台不同，不進 repo，git pull 也不會衝突）
+policy/MUJOCO_LOG.TXT
+MUJOCO_LOG.TXT
+tools/.settings.json
+firmware/RLControl/policy_weights_student.h
