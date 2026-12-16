@@ -1,0 +1,25 @@
+{
+  "levels": [
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "jitter_ms": 0,
+  "window_s": 30.0,
+  "hold_s": 10.0,
+  "retries": 1,
+  "attempts": [
+    {
+      "extra_ms": 20,
+      "attempt": 1,
+      "passed": false,
+      "reason": "剩下的時間湊不滿 10 秒",
+      "streak_s": 1.1404560000000394,
+      "swingup_s": 4.0711759999999995,
+      "latency_ms": 36.72992507204611
+    }
+  ],
+  "best_ms": null
+}
