@@ -1,0 +1,34 @@
+{
+  "levels": [
+    42,
+    45,
+    47,
+    50,
+    55
+  ],
+  "jitter_ms": 0,
+  "window_s": 30.0,
+  "hold_s": 10.0,
+  "retries": 1,
+  "attempts": [
+    {
+      "extra_ms": 42,
+      "attempt": 1,
+      "passed": false,
+      "reason": "剩下的時間湊不滿 10 秒",
+      "streak_s": 0.5402160000000187,
+      "swingup_s": null,
+      "latency_ms": 58.55775369458128
+    },
+    {
+      "extra_ms": 42,
+      "attempt": 2,
+      "passed": false,
+      "reason": "剩下的時間湊不滿 10 秒",
+      "streak_s": 0.5402160000000187,
+      "swingup_s": null,
+      "latency_ms": 58.56555534167468
+    }
+  ],
+  "best_ms": null
+}
