@@ -42,6 +42,29 @@ ft13 在模擬裡低延遲（+0、+10）比較弱，所以兩個任務分開用�
 
 接線測試和 Nano 獨立執行（11）的時序不同，同樣的 +X 不能直接互換；demo 的成績看 11。
 
+## ft8、ft9 學生的延遲階梯（11，12/15 晚上）
+
+兩次都選 `0 15 20 25 30`，每階沒過可以重試 1 次。
+
+| 階 | `ft8` 的學生 | `ft9` 的學生 |
+| --- | --- | --- |
+| +0 | 通過 | 通過 |
+| +15 | 通過（第 26 秒才湊滿 10 秒） | 第 1 次失敗，重試通過 |
+| +20 | 失敗 2 次 | 通過 |
+| +25 | 沒測到 | 通過 |
+| +30 | 沒測到 | 失敗 2 次（最長 1.9、2.2 秒） |
+| **最高通過** | **+15** | **+25** |
+| 紀錄（`policy/recordings/`） | `ladder_20261215_222238` | `ladder_20261215_230048` |
+
+每個學生只測過一輪。蒸餾設定都是 SEED 1、DAgger 5 輪、練習延遲 16–51 ms、評分延遲 15.6、36、46 ms：
+
+| 學生 | 老師 | DAgger 評分 | 位置（`policy/runs/`） |
+| --- | --- | --- | --- |
+| `ft8` | `ft8/last.zip` | 0.191 | `ft8/distill_h16_dagger_dev_last_s1_lat16-51_g15.6-36-46/student.pt` |
+| **`ft9`** | `ft9/best_model.zip` | 0.497 | `ft9/distill_h16_dagger_dev_s1_lat16-51_g15.6-36-46/student.pt` |
+
+要燒這個學生：執行 `10_export_weights` 選 `ft9/distill_h16_dagger_dev_s1_…`，再上傳 `RLControl`。繳交時對應的 `teacher.zip` 是 `ft9/best_model.zip`，`config.json` 是 `ft9/config.json`。
+
 ## 蒸餾（09）
 
 | 蒸餾後的模型 | 蒸餾前 | SEED | DAgger 延遲（練習／評分） | DAgger gate | 敏感度 開／關 | 模擬延遲階梯通過 |
