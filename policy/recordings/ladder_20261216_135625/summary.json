@@ -1,0 +1,52 @@
+{
+  "levels": [
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "jitter_ms": 0,
+  "window_s": 30.0,
+  "hold_s": 10.0,
+  "retries": 1,
+  "attempts": [
+    {
+      "extra_ms": 20,
+      "attempt": 1,
+      "passed": true,
+      "reason": "通過",
+      "streak_s": 10.324127999999899,
+      "swingup_s": 1.484448,
+      "latency_ms": 36.4064406779661
+    },
+    {
+      "extra_ms": 25,
+      "attempt": 1,
+      "passed": true,
+      "reason": "通過",
+      "streak_s": 10.284112000000128,
+      "swingup_s": 2.190776,
+      "latency_ms": 42.18277297297298
+    },
+    {
+      "extra_ms": 30,
+      "attempt": 1,
+      "passed": false,
+      "reason": "剩下的時間湊不滿 10 秒",
+      "streak_s": 1.9207680000000664,
+      "swingup_s": 4.6051519999999995,
+      "latency_ms": 47.010675862068965
+    },
+    {
+      "extra_ms": 30,
+      "attempt": 2,
+      "passed": false,
+      "reason": "剩下的時間湊不滿 10 秒",
+      "streak_s": 1.7006800000000588,
+      "swingup_s": 2.087492,
+      "latency_ms": 46.98403940886699
+    }
+  ],
+  "best_ms": 25
+}
