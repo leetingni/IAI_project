@@ -43,3 +43,10 @@ done; done
 ## 上機與換版標準（11 選 3）
 
 先測三個種子的 r3。前 3 次都 ≤ 1.35 s 才再測 2 輪；9 次 0 失敗、中位數明顯比 ft9 nogate s1_r5（1.40–1.44 s）快才換版，有任何一次失敗就留 s1_r5。
+
+## 蒸餾結果（12/16 18:45，照上面的指令跑完，best_model 和 last 都做了）
+
+- `best_model.zip`（= 第 20 回合）：SEED 0／1／2，各存 r0～r5（`distill_h16_dagger_nogate_s{S}_r{R}/student.pt`），行為克隆在 `distill_h16_aug_s{S}/`。
+- `last.zip`：一樣三個種子，資料夾名稱加 `_last`（`distill_h16_dagger_nogate_last_s{S}_r{R}`、`distill_h16_aug_last_s{S}`）。
+- 匯出好的第 3、5 輪（12 個）：`policy_weights_student_t2v8b_s{0,1,2}_r{3,5}.h`（best）、`policy_weights_student_t2v8b_last_s{0,1,2}_r{3,5}.h`（last）。複製成 `firmware/RLControl/policy_weights_student.h` 再上傳 RLControl。
+- 還沒用 11 測。
