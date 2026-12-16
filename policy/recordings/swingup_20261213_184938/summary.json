@@ -1,0 +1,36 @@
+{
+  "mode": "swingup",
+  "tries": 3,
+  "window_s": 20.0,
+  "hold_s": 10.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "settle_s": null,
+      "passed": false,
+      "reason": "剩下的時間湊不滿 10 秒",
+      "streak_s": 0.08003199999999944,
+      "swingup_s": null,
+      "latency_ms": 16.529615533980582
+    },
+    {
+      "attempt": 2,
+      "settle_s": 1.806084,
+      "passed": true,
+      "reason": "通過",
+      "streak_s": 10.003999999999902,
+      "swingup_s": 1.806084,
+      "latency_ms": 16.23904406779661
+    },
+    {
+      "attempt": 3,
+      "settle_s": null,
+      "passed": false,
+      "reason": "剩下的時間湊不滿 10 秒",
+      "streak_s": 0.20007999999999942,
+      "swingup_s": null,
+      "latency_ms": 16.210267961165048
+    }
+  ],
+  "median_s": null
+}

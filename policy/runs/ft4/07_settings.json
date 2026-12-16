@@ -1,0 +1,20 @@
+{
+  "start_model": "runs/ft3/best_model.zip",
+  "resume_buffer": "runs/ft3/replay_buffer.pkl",
+  "episodes": 40,
+  "episode_length_s": 6.0,
+  "learning_rate": 0.0001,
+  "gradient_steps": 4,
+  "eval_every": 5,
+  "reward_changed": false,
+  "ft_latency_ms": [
+    20,
+    45
+  ],
+  "reward_alive_offset": 15.0,
+  "reward_upright_alive_weight": 5.0,
+  "reward_stillness_bonus_weight": 5.0,
+  "reward_motor_pos_weight": 0.5,
+  "reward_motor_vel_weight": 0.005,
+  "reward_action_rate_weight": 0.0
+}

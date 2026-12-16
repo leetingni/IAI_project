@@ -1,0 +1,93 @@
+{
+  "pendulum": {
+    "derived": {
+      "coulomb_friction_N_m": 0.00011539072880281736,
+      "inertia_measured_kg_m2": 4.741871455448289e-05,
+      "inertia_predicted_kg_m2": 4.6674603598e-05,
+      "viscous_friction_N_m_s": 4.745363566588883e-05
+    },
+    "fit": {
+      "decay_constant_s_inv": 0.5083453528025487,
+      "decay_constant_s_inv_all_runs": [
+        0.5047877914310896,
+        0.536193264911188,
+        0.5083453528025487
+      ],
+      "decay_constant_s_inv_stdev": 0.014041471180563514,
+      "decay_constant_visc_only_s_inv": 1.3150186086570792,
+      "delta_c_per_half_cycle_rad": 0.03183423375292471,
+      "delta_c_per_half_cycle_rad_all_runs": [
+        0.03183423375292471,
+        0.031191126336945773,
+        0.03334937759904387
+      ],
+      "delta_c_per_half_cycle_rad_stdev": 0.0009047588096815814,
+      "envelope_rmse_combined_rad": 0.003862581040392201,
+      "envelope_rmse_visc_only_rad": 0.08592233007306543,
+      "initial_amplitude_rad": 2.9266852711726528,
+      "mean_pair_amplitude_rad": 0.3280296400352381,
+      "median_run_index": 2,
+      "n_extrema_used": 10,
+      "n_runs": 3,
+      "omega_d_rad_s": 12.256872331128324,
+      "omega_d_rad_s_all_runs": [
+        12.254811038657651,
+        12.265924760209657,
+        12.256872331128324
+      ],
+      "omega_d_rad_s_stdev": 0.0048271248131749765,
+      "omega_n_rad_s": 12.267409438805531,
+      "omega_n_rad_s_all_runs": [
+        12.26520298680716,
+        12.27763875671786,
+        12.267409438805531
+      ],
+      "omega_n_rad_s_stdev": 0.005417622978601439,
+      "omega_n_small_amp_rad_s": 12.364551482125528,
+      "omega_n_small_amp_rad_s_all_runs": [
+        12.362157022973836,
+        12.367923546647868,
+        12.364551482125528
+      ],
+      "omega_n_small_amp_rad_s_stdev": 0.0023654233601598986,
+      "period_s": 0.5126254999998991,
+      "period_s_all_runs": [
+        0.512711725000031,
+        0.5122471749999704,
+        0.5126254999998991
+      ],
+      "period_s_stdev": 0.000201762032210432,
+      "r_per_half_cycle": 0.8778360839408612,
+      "r_per_half_cycle_all_runs": [
+        0.8786177811010437,
+        0.871681004436323,
+        0.8778360839408612
+      ],
+      "r_per_half_cycle_stdev": 0.0031022379852407842,
+      "rest_angle_rad": -0.0013907644734717905,
+      "small_amp_period_s": 0.5081611990748471,
+      "small_amp_period_s_all_runs": [
+        0.5082596261722702,
+        0.5080226509713949,
+        0.5081611990748471
+      ],
+      "small_amp_period_s_stdev": 9.720580475764032e-05,
+      "zeta": 0.04143868804072834,
+      "zeta_all_runs": [
+        0.04115608946497301,
+        0.043672344131953166,
+        0.04143868804072834
+      ],
+      "zeta_stdev": 0.0011254934245320592
+    }
+  },
+  "run_meta": {
+    "collected_at": "2026-12-01T20:38:58",
+    "firmware": "LowLevelServer.ino",
+    "fitted_at": "2026-12-01T20:40:15",
+    "hanging_zero_rad": 0.0,
+    "in_dir": "C:\\rip-course\\policy\\sysid_runs\\2026-12-01_203851",
+    "n_free_swing_runs": 3,
+    "wizard_version": "2026-05-20"
+  }
+}

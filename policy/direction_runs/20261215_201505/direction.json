@@ -1,0 +1,11 @@
+{
+  "expected_sign": -1,
+  "final_pen_sign": -1,
+  "runs": [
+    {
+      "label": "before",
+      "pen_sign": -1,
+      "corr": -0.014809364256814773
+    }
+  ]
+}
