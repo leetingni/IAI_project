@@ -135,3 +135,13 @@ ft13 在模擬裡低延遲（+0、+10）比較弱，所以兩個任務分開用�
 - v6 從 +0 到 +42 每一階都過，中間沒有凹陷；v5 在 +40 以上比較強。
 - **要做 07 選 `v6last_stage3`**：07 只會列出 `best_model.zip`，所以把 `v6_stage3/last.zip` 複製成 `v6last_stage3/best_model.zip`，兩個是同一支模型。
 - 關掉韌體量測模型的敏感度是 0.251（開著 0.749），沒有微調就直接上機的風險高。
+
+### v6 的學生（沒做 07，請先用 11 測）
+
+直接從 `v6_stage3/last.zip` 蒸餾，SEED 1，DAgger 5 輪，練習延遲 16–61 ms，評分 15.6／46／51 ms，實機資料用 `ft10` 的 replay buffer。gate 0.687（第 4 輪，5 輪都在 0.657 以上）。
+
+模擬延遲階梯（每階 20 回合）：+0 到 +37 都是 20/20，+40 是 19/20。
+
+- 燒錄：把 `policy/runs/v6_stage3/policy_weights_student_v6last_s1.h` 複製成 `firmware/RLControl/policy_weights_student.h`，再上傳 RLControl。
+- 用 11 測，建議選 `20 30 35 37 40`，目標是過 +35。
+- **這支還沒碰過實機。** `lat2` 學生也是沒做 07 就上機，模擬很好、實機很差。沒過的話，用 `v6last_stage3` 做 07。測過之前，任務一繳交仍以 ft13 第 40 回合的學生（+30）為準。
