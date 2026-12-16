@@ -313,3 +313,22 @@ ft13 在模擬裡低延遲（+0、+10）比較弱，所以兩個任務分開用�
 | 21–30 | 7587 | 5949 |
 
 評估回合：7111、7895、7977、7623、**8206（第 25 回合，`best_model.zip`）**、7911（第 30 回合，`last.zip`）。
+
+## ft18、ft19 的學生（12/16 21:50，leetingni 用 Claude 蒸餾，都還沒上機）
+
+蒸餾方式：`tools_task2/dagger_nogate.py`，每一輪都存（`_r0`～`_r5`），匯出第 3、5 輪。
+
+- ft18：`last.zip` SEED 0／1／2、`checkpoint_ep020.zip` SEED 1，DAgger 練習延遲 30–60 ms。另外用 `distill_last.sh` 同樣的設定蒸了一支 SEED 1，放在 `distill_h16_dagger_dev_last_s1_lat25-60_g36-51-56_b`（加 `_b`，避免蓋掉組員的同名資料夾），`.h` 是 `policy_weights_student_ft18_last_s1_g.h`。
+- ft19：`last.zip` SEED 0／1／2、`best_model.zip`（第 25 回合）SEED 1，DAgger 練習延遲 **30–65 ms**。另外用 `distill_last.sh` 的設定蒸了 SEED 1（gate 0.652），`.h` 是 `policy_weights_student_ft19_last_s1_g.h`。
+
+模擬快篩（連續平衡滿 10 秒的回合數）：
+
+| 學生 | +35 | +37 | +40 | +42 | +45 | +47 | +50 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ft18 全部 9 支（6 回合） | 6 | 6 | 6 | 6 | 0 | — | — |
+| ft19 last s1_r5（`policy_weights_student_ft19_last_s1_r5.h`，10 回合） | 6/6 | 6/6 | 6/6 | **10/10** | **7/10** | 0/10 | 0/10 |
+| ft19 last s1_g（10 回合） | 6/6 | 6/6 | 6/6 | 10/10 | 3/10 | 0/10 | 0/10 |
+| ft19 其他（last s0_r3／s0_r5／s1_r3／s2_r3、best s1_r3，6 回合） | 6 | 6 | 6 | 6 | 0 | — | — |
+| ft19 last s2_r5、best s1_r5（6 回合） | 6 | 6 | 6 | 0–1 | 0 | — | — |
+
+上機建議：先測 **ft19 last s1_r5**，選 `37 40 42 45 47`。模擬中間（+25、+30）的凹陷不用理會，ft17 已經證明實機會過。
