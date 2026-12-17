@@ -1,0 +1,36 @@
+{
+  "mode": "swingup",
+  "tries": 3,
+  "window_s": 20.0,
+  "hold_s": 10.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "settle_s": 1.1245079999999998,
+      "passed": true,
+      "reason": "通過",
+      "streak_s": 10.1640639999999,
+      "swingup_s": 1.1245079999999998,
+      "latency_ms": 16.26132624113475
+    },
+    {
+      "attempt": 2,
+      "settle_s": 1.564676,
+      "passed": true,
+      "reason": "通過",
+      "streak_s": 10.224087999999899,
+      "swingup_s": 1.564676,
+      "latency_ms": 16.282078098471985
+    },
+    {
+      "attempt": 3,
+      "settle_s": 1.10494,
+      "passed": true,
+      "reason": "通過",
+      "streak_s": 10.2040799999999,
+      "swingup_s": 1.10494,
+      "latency_ms": 16.261479646017698
+    }
+  ],
+  "median_s": 1.1245079999999998
+}
